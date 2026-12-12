@@ -24,3 +24,7 @@ Models read, critique, and synthesize each other's work using shared local files
 - **Diversity**: Different models = better architectural decisions.
 - **Accuracy**: Models catch each other's blind spots.
 - **Consensus**: clear agreement or highlighted trade-offs.
+
+## Disclaimer
+
+This is an **unofficial**, community-maintained protocol for Cursor. It is **not affiliated with, endorsed by, or sponsored by Anysphere or Cursor**.
